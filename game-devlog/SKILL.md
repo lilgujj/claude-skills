@@ -5,12 +5,14 @@ description: Sets up and runs "marketing from the first line of code" for a game
 
 # Game devlog
 
+Talk to the owner in their language: translate every label, option and notification below.
+
 Goal: the owner never has to say what to record. Sessions catch good moments themselves,
 a reminder says "post this today" with everything ready to paste, and the owner only
 uploads by hand. Nothing is ever published without the owner's yes.
 
 Pick the mode from the request: **setup** (first run in a repo), **settings**
-(`/game-devlog` in a repo that is already set up, or "inställningar"), **sort**, **plan**,
+(`/game-devlog` in a repo that is already set up, or "settings"), **sort**, **plan**,
 **package**, **status**.
 
 File names below are defaults; `files` in the config can point elsewhere (log, taste,
@@ -22,13 +24,13 @@ there applies from the next reminder on.
 
 Show the current settings as 3–5 short lines, then open AskUserQuestion with the current
 value marked "(nu)" as the first option of each question:
-- Round 1: **Story** (Av / Varje dag / Vardagar / Helger) · **Story-tid** (07:00 / 08:00 /
-  12:00 / 20:00) · **Klippdagar** (Sön/Tis/Tors / Mån/Ons/Fre / Varje dag / En gång i
-  veckan, sön) · **Klipptid** (18:00 / 12:00 / 20:00 / 07:00).
-- Round 2: **Plattformar** (multiSelect: Instagram, TikTok, YouTube Shorts) · **Fånga
-  material** (Automatiskt / Bara när jag ber om det) · **Sortera** (Söndag kväll / Fredag / Av) · **Notis vid nytt material** (På / Av) · **Snabbsortering direkt** (På / Av) · **Posttyper** (multiSelect: Reels,
-  Karuseller, Före/efter, Bug of the week) · **Påminnelser** (På / Pausade).
-"Other" answers are free text (e.g. "tis och lör 19:30"); parse them.
+- Round 1: **Story** (Off / Every day / Weekdays / Weekends) · **Story time** (07:00 / 08:00 /
+  12:00 / 20:00) · **Clip days** (Sun/Tue/Thu / Mon/Wed/Fri / Every day / Once a
+  week, Sun) · **Clip time** (18:00 / 12:00 / 20:00 / 07:00).
+- Round 2: **Platforms** (multiSelect: Instagram, TikTok, YouTube Shorts) · **Capture
+  material** (Automatically / Only when I ask) · **Sort** (Sunday evening / Friday / Off) · **Notify on new material** (On / Off) · **Quick sort right away** (On / Off) · **Post types** (multiSelect: Reels,
+  Carousels, Before/after, Bug of the week) · **Reminders** (On / Paused).
+"Other" answers are free text (e.g. "tue and sat 19:30"); parse them.
 Then write `devlog.config.json`, update the Rhythm line in `SOCIAL_LOG.md`, and re-sync
 the reminders (below) only if a day, time, on/off or pause changed. Reply in one line
 with what changed.
@@ -67,14 +69,14 @@ Agents capture freely; nothing becomes a post until the owner has sorted it. Run
 sort reminder fires or the owner says "sortera".
 1. Take the unsorted Material bank rows (no verdict). For each, show the best still (or a
    frame from the clip) embedded as an image with one line on what it is.
-2. AskUserQuestion, up to 4 items per round: **Bra** (keep for posts) / **Nja** (keep, low
-   priority) / **Skit** (drop) / **Gör om** (good idea, bad shot: retake). Other = a reason.
-3. Write the verdict in the bank row's Verdict column. Skit rows move to a "Sorted out"
-   list (files stay on disk). Gör om rows go to "Retake" with what to fix.
+2. AskUserQuestion, up to 4 items per round: **Good** (keep for posts) / **Meh** (keep, low
+   priority) / **Bad** (drop) / **Redo** (good idea, bad shot: retake). Other = a reason.
+3. Write the verdict in the bank row's Verdict column. Bad rows move to a "Sorted out"
+   list (files stay on disk). Redo rows go to "Retake" with what to fix.
 4. Append what was learned to `SOCIAL_TASTE.md` (committed): a short rule per pattern,
-   e.g. "Bra: big effects close up, portrait" / "Skit: menus with test data, tiny UI".
+   e.g. "Good: big effects close up, portrait" / "Bad: menus with test data, tiny UI".
    Merge into existing rules instead of growing a list; keep it under ~30 lines.
-Only Bra and Nja rows may be planned into posts.
+Only Good and Meh rows may be planned into posts.
 5. Keep reading cheap: move posted plan rows and Sorted out lines older than 30 days to
    `SOCIAL_LOG_ARCHIVE.md` (never read unless asked), so SOCIAL_LOG.md stays short. Reply in one line: kept/dropped/retakes.
 
@@ -95,12 +97,12 @@ Full resolution, portrait for phone games. Folder: `devlog/<YYYY-MM-DD>-<feature
   skip what they called skit, and retake the "Retake" items when that part is on screen.
 - If `capture` is `auto` in devlog.config.json, catch the cool things unasked: a new effect, boss, level, UI moment, a funny bug, a
   before/after. Shot or 5–15 s clip then and there, plus one row in the Material bank.
-- Right after a new bank row, if `notify` is on: send a PushNotification ("Nytt material:
+- Right after a new bank row, if `notify` is on: send a PushNotification ("New material:
   <what> · <folder>") and embed the still or the clip itself (`![](/abs/path.mp4)` plays
   in T3 Code) in the reply. One notification per moment, not per file.
 - If `quick_sort` is on: at the end of that turn (never mid-task, so work isn't blocked),
-  ask Bra / Nja / Skit / Gör om for the new material in one AskUserQuestion. Write the
-  verdict and taste rule as in **Sort**. On Gör om, ask what's wrong (Other) and retake it
+  ask Good / Meh / Bad / Redo for the new material in one AskUserQuestion. Write the
+  verdict and taste rule as in **Sort**. On Redo, ask what's wrong (Other) and retake it
   right then while the scene is still set up. Unanswered items wait for the weekly sort.
 - A feature, fix or balance change with shots gets `notes.md`: what is shown, why it
   changed, bugs found, what was faked/test data.
