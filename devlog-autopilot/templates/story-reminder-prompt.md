@@ -6,5 +6,5 @@ devlog/*-stories-s*/stories.json whose days include today. Reply in {{LANGUAGE}}
    no stories, skip.
 3. If it teases today's clip, say the clip comes at the post time.
 If no day matches (season over), say so in one line and offer to make the next 30-day
-season from the Material bank (game-devlog skill). Do not post anything and do not
+season from the Material bank (devlog-autopilot skill). Do not post anything and do not
 change files.

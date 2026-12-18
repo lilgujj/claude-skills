@@ -10,5 +10,5 @@ everything ready to paste. Read devlog.config.json first: skip platforms not in 
    code block; not made for kids; Public.
 5. End: "say 'posted' when it's out". If an earlier row has no Posted date, one line.
    If nothing is planned today or fewer than 4 unposted rows are left, say so and offer
-   to plan the next two weeks from the Material bank (game-devlog skill).
+   to plan the next two weeks from the Material bank (devlog-autopilot skill).
 Do not post anything and do not change files.

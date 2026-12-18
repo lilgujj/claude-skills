@@ -1,6 +1,6 @@
 ---
-name: game-devlog
-description: Sets up and runs "marketing from the first line of code" for a game project - a gitignored devlog/ capture folder, a CLAUDE.md block that makes every session record cool moments on its own, a social log (post plan + material bank), ready-to-paste post folders for Instagram, TikTok and YouTube Shorts, and a scheduled posting reminder. Use when the user runs /game-devlog, starts a new game repo and wants devlog/social media set up, or asks to plan, package or remind about devlog posts.
+name: devlog-autopilot
+description: Sets up and runs "marketing from the first line of code" for a game project - a gitignored devlog/ capture folder, a CLAUDE.md block that makes every session record cool moments on its own, a social log (post plan + material bank), ready-to-paste post folders for Instagram, TikTok and YouTube Shorts, and a scheduled posting reminder. Use when the user runs /devlog-autopilot, starts a new game repo and wants devlog/social media set up, or asks to plan, package or remind about devlog posts.
 ---
 
 # Game devlog
@@ -12,7 +12,7 @@ a reminder says "post this today" with everything ready to paste, and the owner 
 uploads by hand. Nothing is ever published without the owner's yes.
 
 Pick the mode from the request: **setup** (first run in a repo), **settings**
-(`/game-devlog` in a repo that is already set up, or "settings"), **sort**, **plan**,
+(`/devlog-autopilot` in a repo that is already set up, or "settings"), **sort**, **plan**,
 **package**, **status**.
 
 File names below are defaults; `files` in the config can point elsewhere (log, taste,

@@ -3,7 +3,7 @@
 Skills for [Claude Code](https://claude.com/claude-code), made while building my game
 [Undor](https://undor.app/play) alone.
 
-## game-devlog: marketing from the first line of code
+## devlog-autopilot: marketing from the first line of code
 
 You make the game. Your Claude Code sessions make the content.
 
@@ -19,7 +19,7 @@ You make the game. Your Claude Code sessions make the content.
 ### Install
 
     git clone https://github.com/lilgujj/claude-skills.git
-    ln -s "$PWD/claude-skills/game-devlog" ~/.claude/skills/game-devlog
+    ln -s "$PWD/claude-skills/devlog-autopilot" ~/.claude/skills/devlog-autopilot
 
-Then run `/game-devlog` inside your game's repo. The first run sets everything up; later
+Then run `/devlog-autopilot` inside your game's repo. The first run sets everything up; later
 runs open the settings.

@@ -17,7 +17,7 @@ When the shots show a feature, fix or balance change, add `notes.md` there: what
 why it changed, bugs found, what was faked or test data. Pure debugging shots need nothing.
 
 Capture here: {{CAPTURE_COMMANDS}}
-What to capture, which platforms and the posting rhythm: `devlog.config.json` (change it with `/game-devlog`).
+What to capture, which platforms and the posting rhythm: `devlog.config.json` (change it with `/devlog-autopilot`).
 
-Planning, packaging and the posting reminder: the `game-devlog` skill. Never publish
+Planning, packaging and the posting reminder: the `devlog-autopilot` skill. Never publish
 anything without the owner's yes for that post.
