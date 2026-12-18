@@ -7,6 +7,9 @@ Skills for [Claude Code](https://claude.com/claude-code), made while building my
 
 You make the game. Your Claude Code sessions make the content.
 
+And because every clip comes from you actually playing what you just built, you get to know
+your own game while you make it. Playtesting and content become the same thing.
+
 - **Catches the cool moments itself.** When a session builds something that looks good on
   screen (a new effect, a boss, a funny bug), it takes the screenshot or clip into
   `devlog/` and adds it to a material bank. You never have to remember to record.
