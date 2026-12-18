@@ -76,6 +76,12 @@ sort reminder fires or the owner says "sortera".
 4. Append what was learned to `SOCIAL_TASTE.md` (committed): a short rule per pattern,
    e.g. "Good: big effects close up, portrait" / "Bad: menus with test data, tiny UI".
    Merge into existing rules instead of growing a list; keep it under ~30 lines.
+   When a Bad or Redo is about the game itself, not the shot (the scene looks dull, the
+   effect is weak, the UI is unreadable), say so and offer one fix in a single
+   AskUserQuestion: **Fix the game** (write a short `<THING>_PLAN.md` with what looks
+   wrong and the change, then start a background agent on it, or hand it to the
+   current session if idle) / **Plan only** (write the plan, nothing else) / **Skip**.
+   Content can't be better than the game, so this is the most valuable answer in a sort.
 Only Good and Meh rows may be planned into posts.
 5. Keep reading cheap: move posted plan rows and Sorted out lines older than 30 days to
    `SOCIAL_LOG_ARCHIVE.md` (never read unless asked), so SOCIAL_LOG.md stays short. Reply in one line: kept/dropped/retakes.
@@ -94,7 +100,7 @@ Full resolution, portrait for phone games. Folder: `devlog/<YYYY-MM-DD>-<feature
 ## Rules every session follows (they live in the CLAUDE.md block)
 
 - Read `SOCIAL_TASTE.md` before capturing and follow it: shoot what the owner has kept,
-  skip what they called skit, and retake the "Retake" items when that part is on screen.
+  skip what they called Bad, and retake the "Retake" items when that part is on screen.
 - If `capture` is `auto` in devlog.config.json, catch the cool things unasked: a new effect, boss, level, UI moment, a funny bug, a
   before/after. Shot or 5–15 s clip then and there, plus one row in the Material bank.
 - Right after a new bank row, if `notify` is on: send a PushNotification ("New material:
@@ -103,7 +109,8 @@ Full resolution, portrait for phone games. Folder: `devlog/<YYYY-MM-DD>-<feature
 - If `quick_sort` is on: at the end of that turn (never mid-task, so work isn't blocked),
   ask Good / Meh / Bad / Redo for the new material in one AskUserQuestion. Write the
   verdict and taste rule as in **Sort**. On Redo, ask what's wrong (Other) and retake it
-  right then while the scene is still set up. Unanswered items wait for the weekly sort.
+  right then while the scene is still set up. If the problem is the game, not the shot,
+  offer the fix as in **Sort**. Unanswered items wait for the weekly sort.
 - A feature, fix or balance change with shots gets `notes.md`: what is shown, why it
   changed, bugs found, what was faked/test data.
 - Debug-only shots need no notes and no bank row.
