@@ -6,3 +6,7 @@ Short rules, merged, newest wisdom wins.
 ## Keep shooting
 
 ## Skip
+
+## Voice
+
+Rules and the owner's own captions (last ~5). Drafts are written from these.

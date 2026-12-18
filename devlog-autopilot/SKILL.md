@@ -28,7 +28,7 @@ value marked "(nu)" as the first option of each question:
   12:00 / 20:00) · **Clip days** (Sun/Tue/Thu / Mon/Wed/Fri / Every day / Once a
   week, Sun) · **Clip time** (18:00 / 12:00 / 20:00 / 07:00).
 - Round 2: **Platforms** (multiSelect: Instagram, TikTok, YouTube Shorts) · **Capture
-  material** (Automatically / Only when I ask) · **Sort** (Sunday evening / Friday / Off) · **Notify on new material** (On / Off) · **Quick sort right away** (On / Off) · **Post types** (multiSelect: Reels,
+  material** (Automatically / Only when I ask) · **Sort** (Sunday evening / Friday / Off) · **Notify on new material** (On / Off) · **Quick sort right away** (On / Off) · **Captions** (Draft in my voice / I write my own) · **Post types** (multiSelect: Reels,
   Carousels, Before/after, Bug of the week) · **Reminders** (On / Paused).
 "Other" answers are free text (e.g. "tue and sat 19:30"); parse them.
 Then write `devlog.config.json`, update the Rhythm line in `SOCIAL_LOG.md`, and re-sync
@@ -132,6 +132,16 @@ In `devlog/<date>-<post>/instagram/`:
   Reels only).
 - Captions in English unless the owner says otherwise. Honest: say when something is
   work in progress; never show test data as real players.
+- **The owner's voice, not an AI's.** `captions` in the config: `draft` (default) or
+  `own`. With `own`, leave each text as a one-line prompt of what the clip shows and only
+  fill hashtags and settings. With `draft`, write from the **Voice** section of the taste
+  file (their real captions and rules) and avoid the usual AI tells: no em dashes, no
+  "dive into", "level up", "journey", "game-changer", no emoji unless their voice uses them.
+- Before a post counts as ready, show its caption and title and ask **Use** / **Edit** /
+  **Write my own**. Their final text is what ships. When they edit or write their own,
+  save that text as an example under **Voice** and add a short rule for what changed
+  (e.g. "shorter, no question at the end", "lowercase, one hashtag line"). Keep the last
+  ~5 examples, so the drafts sound more like them each time.
 
 ## Stories (daily)
 

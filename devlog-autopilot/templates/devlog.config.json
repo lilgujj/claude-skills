@@ -4,6 +4,7 @@
   "language": "sv",
   "files": { "log": "SOCIAL_LOG.md", "taste": "SOCIAL_TASTE.md", "stories": "devlog/*-stories-s*/stories.json" },
   "capture": "auto",
+  "captions": "draft",
   "notify": true,
   "quick_sort": true,
   "platforms": ["instagram", "tiktok", "youtube"],
