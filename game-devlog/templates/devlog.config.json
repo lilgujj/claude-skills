@@ -1,0 +1,15 @@
+{
+  "game": "{{GAME}}",
+  "handles": { "instagram": "", "tiktok": "", "youtube": "" },
+  "language": "sv",
+  "files": { "log": "SOCIAL_LOG.md", "taste": "SOCIAL_TASTE.md", "stories": "devlog/*-stories-s*/stories.json" },
+  "capture": "auto",
+  "notify": true,
+  "quick_sort": true,
+  "platforms": ["instagram", "tiktok", "youtube"],
+  "story": { "on": true, "days": ["mon","tue","wed","thu","fri","sat","sun"], "time": "07:00" },
+  "posts": { "days": ["sun","tue","thu"], "time": "18:00", "types": ["reel","carousel","before-after"] },
+  "sort": { "on": true, "day": "sun", "time": "20:00" },
+  "paused": false,
+  "reminders": { "story": null, "posts": null, "sort": null }
+}
