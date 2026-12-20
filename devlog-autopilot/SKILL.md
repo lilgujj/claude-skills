@@ -128,7 +128,8 @@ bank rows up. Ask the owner once to OK the plan.
 In `devlog/<date>-<post>/instagram/`:
 - media: `01-reel.mp4` (1080×1920, H.264, ≤60 s) or `NN-slide.jpg` (1080×1350).
 - `caption.txt` (Instagram: hook line, 2–4 short lines, 5–10 hashtags),
-  `tiktok.txt` (shorter, ≤5 hashtags), `youtube.txt` (title ≤100 chars, then description;
+  `tiktok.txt` (shorter, ≤5 hashtags; a carousel starts with "Title:" ≤90 chars, then
+  "Description:", since TikTok photo posts have a title field), `youtube.txt` (title ≤100 chars, then description;
   Reels only).
 - Captions in English unless the owner says otherwise. Honest: say when something is
   work in progress; never show test data as real players.
