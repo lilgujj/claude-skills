@@ -131,6 +131,14 @@ In `devlog/<date>-<post>/instagram/`:
   `tiktok.txt` (shorter, ≤5 hashtags; a carousel starts with "Title:" ≤90 chars, then
   "Description:", since TikTok photo posts have a title field), `youtube.txt` (title ≤100 chars, then description;
   Reels only).
+- When a post is ready, also copy its media to the owner's **posts folder** (config
+  `files.postsFolder`, default `~/Desktop/<Game>-posts/`), named `<n> - <date> - <title> (Reel|Carousel).mp4`
+  (a carousel as a folder of its images), so the upload dialog finds it without digging.
+- **Voice-over** (optional): the owner records lines (one per beat) as an .m4a and sends it.
+  Write 5-6 short lines with energy: a personal hook in the first second ("I made a game
+  where..."), true game-feel facts, no filler. Show the current video before they record.
+  Time each beat to its spoken line, keep music low under the voice, and make the clip show
+  what the line names at that word.
 - Captions in English unless the owner says otherwise. Honest: say when something is
   work in progress; never show test data as real players.
 - **The owner's voice, not an AI's.** `captions` in the config: `draft` (default) or
@@ -156,5 +164,7 @@ Make the next season when the story reminder says the current one ends.
 
 The scheduled reminder (templates/reminder-prompt.md) finds today's planned row and
 replies with the folder, the file to upload and every caption/title/setting per platform
-in code blocks. When the owner says "uppladdat"/"posted", write the date in the Posted
+in code blocks. When the owner schedules several posts at once, group by **platform**, not
+by post: all Instagram posts (date, file link in the posts folder, caption), then all YouTube,
+then all TikTok, so they can finish one app at a time. When the owner says "uppladdat"/"posted", write the date in the Posted
 column. Never post or publish anything yourself.
