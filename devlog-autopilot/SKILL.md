@@ -111,6 +111,11 @@ Full resolution, portrait for phone games. Folder: `devlog/<YYYY-MM-DD>-<feature
   verdict and taste rule as in **Sort**. On Redo, ask what's wrong (Other) and retake it
   right then while the scene is still set up. If the problem is the game, not the shot,
   offer the fix as in **Sort**. Unanswered items wait for the weekly sort.
+- A clip must feel alive: the camera is always moving a little, in one direction and without
+  stopping (swing round the subject, then in), and something in the scene moves too. No
+  still camera on someone sitting still, no plain straight push in. Smooth all the way:
+  start after any jerk and check the clip frame by frame. The face or thing it is about must
+  be clearly seen at the end. Only a before/after keeps the camera fixed.
 - A feature, fix or balance change with shots gets `notes.md`: what is shown, why it
   changed, bugs found, what was faked/test data.
 - Debug-only shots need no notes and no bank row.

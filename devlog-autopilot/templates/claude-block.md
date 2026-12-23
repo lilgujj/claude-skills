@@ -16,6 +16,9 @@ ask Good / Meh / Bad / Redo at the end of the turn and retake at once on Redo.
 When the shots show a feature, fix or balance change, add `notes.md` there: what is shown,
 why it changed, bugs found, what was faked or test data. Pure debugging shots need nothing.
 
+A clip must feel alive: the camera moves gently the whole time, one way and smoothly, never still on
+someone sitting still (only a before/after keeps it fixed).
+
 Capture here: {{CAPTURE_COMMANDS}}
 What to capture, which platforms and the posting rhythm: `devlog.config.json` (change it with `/devlog-autopilot`).
 
