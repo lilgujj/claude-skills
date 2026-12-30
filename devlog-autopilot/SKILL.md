@@ -112,10 +112,9 @@ Full resolution, portrait for phone games. Folder: `devlog/<YYYY-MM-DD>-<feature
   right then while the scene is still set up. If the problem is the game, not the shot,
   offer the fix as in **Sort**. Unanswered items wait for the weekly sort.
 - A clip must feel alive: the camera is always moving a little, in one direction and without
-  stopping (swing round the subject, then in), and something in the scene moves too. No
-  still camera on someone sitting still, no plain straight push in. Smooth all the way:
-  start after any jerk and check the clip frame by frame. The face or thing it is about must
-  be clearly seen at the end. Only a before/after keeps the camera fixed.
+  stopping, and something in the scene moves too. Smooth all the way, no jerks. The face or
+  thing it is about is clearly seen. Only a before/after keeps the camera fixed. How to build
+  a clip that is worth posting: **A Reel that says something**.
 - A feature, fix or balance change with shots gets `notes.md`: what is shown, why it
   changed, bugs found, what was faked/test data.
 - Debug-only shots need no notes and no bank row.
@@ -123,10 +122,54 @@ Full resolution, portrait for phone games. Folder: `devlog/<YYYY-MM-DD>-<feature
 ## Plan
 
 Read `SOCIAL_LOG.md`. Turn bank rows into two weeks of posts on the post days, mixing
-types: Reel (8–25 s, hook in first second), carousel (up to 10 images, 4:5), before/after,
+types: Reel (8–13 s, hook in first second), carousel (up to 10 images, 4:5), before/after,
 "bug of the week", timelapse, milestone. One row per post in the plan table with its
 folder and the source clips/seconds it uses (no clip used twice by accident). Move used
 bank rows up. Ask the owner once to OK the plan.
+Posts go out in the order things were made, so that whoever scrolls back sees the game grow: new
+material goes last in the plan, never in between. Mark a post that shows something unreleased
+"not before <version>", in the plan and in its folder's name. When a post is remade, replace the
+file everywhere it lies and say if an old one is already scheduled.
+
+## A Reel that says something
+
+Pretty is not enough. "Look what I built" gets "nice, but it doesn't say much".
+
+**Before filming, write the lines.** 3-5 short spoken lines that answer: what happens, and why
+would anybody care? Look in the game first (its story texts, its rules, the commit that changed
+it) and tell what is true there. A ghost standing in a village is a picture; "there are twelve
+skulls inside him and nobody remembers their names, so now I'm helping him" is a story. Shapes
+that work:
+- **Problem, fix, twist:** it used to do this / so I fixed it / and now it wrecks my towers.
+- **The chain:** what one does and what it gives (catch a fish, cook it, hit harder).
+- **The rule in one picture:** every boss that reaches my gate gets thrown back.
+Each line gets a scene that shows exactly that. A line with nothing to show is cut.
+
+**Pace.** 8-13 s in all. Whoever the clip is about is in view for a full 3 s at the start; the
+point comes right after. About the game's own speed (80-95 %); slow down only what is over too
+fast to be seen. One gliding camera per scene, soft dissolves (0.6 s), never hard cuts. 15 s at
+60 % speed is "slow and boring", a subject seen for under 2 s is "too fast".
+
+**Before/after.** The before must be understood too: near, 2-2.5 s, with a word for what was
+wrong with it. Film it in the real old build (a git worktree of the commit before), never
+imitate it. The same camera path in both makes the dissolve change only the thing itself.
+
+**Staged is fine, impossible is not.** Bodies may be placed and felled on cue, but only where it
+could happen in the game: on the road, inside the play area, nothing in front of them or through
+them. Hide menus and debug text, and any number the staging itself causes. Write in `notes.md` what was
+staged, slowed or lit for the film, and never claim in the caption what the game does not do.
+
+**Look before you show.** Make a contact sheet of the finished clip (2-3 frames a second) and go
+through it: feet on the floor and not in it, faces seen, heads and hands not cut off, text not
+over the face, nothing blinking for a single frame. What looks wrong is often a bug in the game:
+fix it there, commit, and film again. Say what was found.
+
+**Sound.** Lively music, low if there will be a voice, and a sound effect on the turn of each scene.
+Make the picture first with the lines as text, so it works without a voice; the owner records
+when they like, and the clip is timed to it afterwards.
+
+**Carousel.** 5-7 slides, one thing growing step by step on each (small to large, left to right),
+a short joke as its title, everything on the last slide with a question to the reader.
 
 ## Package (one post)
 
@@ -137,8 +180,10 @@ In `devlog/<date>-<post>/instagram/`:
   "Description:", since TikTok photo posts have a title field), `youtube.txt` (title ≤100 chars, then description;
   Reels only).
 - When a post is ready, also copy its media to the owner's **posts folder** (config
-  `files.postsFolder`, default `~/Desktop/<Game>-posts/`), named `<n> - <date> - <title> (Reel|Carousel).mp4`
-  (a carousel as a folder of its images), so the upload dialog finds it without digging.
+  `files.postsFolder`, default `~/Desktop/<Game>-posts/`), in a folder of its own named
+  `<n> - <date> - <title> (Reel|Carousel)`: the video or the numbered images, and `Instagram.txt`,
+  `TikTok.txt` and `YouTube.txt`, ready to paste. In Meta Business Suite a Reel goes through
+  "Create reel"; "Create post" refuses 9:16.
 - **Voice-over** (optional): the owner records lines (one per beat) as an .m4a and sends it.
   Write 5-6 short lines with energy: a personal hook in the first second ("I made a game
   where..."), true game-feel facts, no filler. Show the current video before they record.
